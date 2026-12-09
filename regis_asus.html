@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก ASUS</title>
+</head>
+<body>
+    <h1>สมัครสมาชิก ASUS</h1>
+    <form action="submit_registration.php" method="POST">
+        <label for="username">ชื่อผู้ใช้:</label>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="email">อีเมล:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">รหัสผ่าน:</label>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label for="confirm_password">ยืนยันรหัสผ่าน:</label>
+        <input type="password" id="confirm_password" name="confirm_password" required><br><br>
+
+        <select name="year" aria-label="ปี" required>
+      <option value="" disabled selected>ปี</option>
+      <option value="2005">2005</option>
+      <option value="2004">2004</option>
+      <option value="2003">2003</option>
+    </select>
+    <br><br>
+
+    <select name="month" aria-label="เดือน" required>
+      <option value="" disabled selected>เดือน</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+      <option value="11">11</option>
+      <option value="12">12</option>
+    </select>
+    <br><br>
+
+    <select name="day" aria-label="วัน" required>
+      <option value="" disabled selected>วัน</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+    </select>
+    <br><br>
+
+        <input type="checkbox" id="accept_all" name="accept_all">
+    <label for="accept_all">ข้าพเจ้ายอมรับทุกข้อต่อไปนี้และนโยบายความเป็นส่วนตัว</label>
+    <br><br>
+
+        <input type="submit" value="สมัครสมาชิก">
+    </form>
+</body>
+</html>
